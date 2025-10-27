@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поступление — Engineering College</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Engineering College</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">О колледже</a></li>
+          <li class="nav-item"><a class="nav-link active" href="admissions.html">Поступление</a></li>
+          <li class="nav-item"><a class="nav-link" href="student-life.html">Студенческая жизнь</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Контакты</a></li>
+          <li class="nav-item"><a class="nav-link" href="registration.html">Регистрация</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5 pt-5">
+    <h1 class="text-center mb-4">Поступление</h1>
+
+    <section>
+      <h2>Процесс поступления</h2>
+      <ol>
+        <li>Выберите программу обучения.</li>
+        <li>Заполните онлайн-заявку на странице <a href="registration.html">Регистрация</a>.</li>
+        <li>Ожидайте письмо-подтверждение от приёмной комиссии.</li>
+      </ol>
+    </section>
+
+    <section class="mt-4">
+      <h2>Таблица стоимости обучения</h2>
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead class="table-light">
+            <tr>
+              <th>Программа</th>
+              <th>Продолжительность</th>
+              <th>Стоимость / семестр</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Компьютерная инженерия</td><td>4 года</td><td>45 000 ₽</td></tr>
+            <tr><td>Электротехника</td><td>4 года</td><td>42 000 ₽</td></tr>
+            <tr><td>Строительство</td><td>4 года</td><td>40 000 ₽</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light text-center py-3 mt-5">
+    <p>&copy; <span id="year"></span> Engineering College</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

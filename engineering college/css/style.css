@@ -1,0 +1,50 @@
+/* Общие стили */
+body {
+    font-family: "Inter", sans-serif;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4 {
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .navbar-brand {
+    font-weight: 600;
+  }
+  
+  /* Отступы для контента под фиксированной навигацией */
+  main {
+    padding-top: 4rem;
+  }
+  
+  footer {
+    border-top: 1px solid #ddd;
+  }
+  
+  /* Формы */
+  .form-control:invalid {
+    border-color: #dc3545;
+  }
+  
+  .form-control:valid {
+    border-color: #198754;
+  }
+  
+  /* Кнопка "вверх" */
+  #toTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    z-index: 1000;
+  }
+  
+  /* Утилиты */
+  .visually-hidden-focusable:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+  }
+  
